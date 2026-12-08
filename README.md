@@ -37,7 +37,7 @@ A modular Python voice assistant pipeline featuring wake-word detection (**Nova*
 
    ```bash
    git clone <your-repo-url>
-   cd <your-repo-directory>
+   cd voice-assistant
    python -m venv .venv
    source .venv/bin/activate  # On Windows: .venv\Scripts\activate
    ```
